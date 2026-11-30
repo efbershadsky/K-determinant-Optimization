@@ -1,3 +1,3 @@
 # K-determinant-optimization
-This project describes a new ab initio quantum chemistry method.
-This project is part of the paper "K-determinant optimization: a new ab initio quantum chemistry method".
+In this project I describe a new high precision ab initio electronic structure method. This new method is based on minimizing the energy of the quantum system among all wave functions that can be represented as the sum of exactly K determinants. The minimization was performed using the BFGS algorithm. 
+
